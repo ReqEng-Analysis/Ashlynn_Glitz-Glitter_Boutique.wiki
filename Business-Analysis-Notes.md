@@ -58,33 +58,33 @@ https://ieeexplore.ieee.org/document/8559686
 https://www.bridging-the-gap.com/business-analysis-process/
 
 1. Get Oriented
-        a. It is important to clarify the scope, requirements, and business objectives as quickly as possible
-	b. That doesn't mean get knee-deep into the detailed requirements right away
-	c. Take time to get oriented, this will ensure you are not only moving quickly but also able to be an effective and confident contributor on the project
-	d. Responsibilities
-		i. Clarify your role as a BA to ensure we are cresting deliverables that meet stakeholder needs
-		ii. Determine primary stakeholders to engage in defining the project's business objects and scope, consult early in the project
-		iii. Understand project history
-		iv. Understand existing systems and business processes
+        > a. It is important to clarify the scope, requirements, and business objectives as quickly as possible
+	> b. That doesn't mean get knee-deep into the detailed requirements right away
+	> c. Take time to get oriented, this will ensure you are not only moving quickly but also able to be an effective and confident contributor on the project
+	> d. Responsibilities
+		> > i. Clarify your role as a BA to ensure we are cresting deliverables that meet stakeholder needs
+		> > ii. Determine primary stakeholders to engage in defining the project's business objects and scope, consult early in the project
+		> > iii. Understand project history
+		> > iv. Understand existing systems and business processes
 2. Discover the Primary Business Objectives
-	a. Uncovering and getting agreement on the business needs early in a project and before scope is defined is the quickest path forward to a successful project.
-	b. Key responsibilities
-		i. Discovering the why behind the project from primary stakeholders
-		ii. Reconciling conflicting expectations so the project is done with a shared understanding of business objectives
-		iii. Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements.
+	> a. Uncovering and getting agreement on the business needs early in a project and before scope is defined is the quickest path forward to a successful project.
+	> b. Key responsibilities
+		> > i. Discovering the why behind the project from primary stakeholders
+		> > ii. Reconciling conflicting expectations so the project is done with a shared understanding of business objectives
+		> > iii. Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements.
 3. Define Scope
-	a. Scope makes the business needs tangible in such a way that multiple project team participants can envision their contribution to the project and the implementation
-	b. Responsibilities:
-		i. Defining a solution approach to determine the nature and extent of tech and business process changes to be made as part of implementing the solution
-		ii. Drafting a scope statement and reviewing it with business and tech stakeholders to ensure clarity
-		iii. Confirming the business case to ensure that it still makes sense for your organization to invest in the project
+	> a. Scope makes the business needs tangible in such a way that multiple project team participants can envision their contribution to the project and the implementation
+	> b. Responsibilities:
+		> > i. Defining a solution approach to determine the nature and extent of tech and business process changes to be made as part of implementing the solution
+		> > ii. Drafting a scope statement and reviewing it with business and tech stakeholders to ensure clarity
+		> > iii. Confirming the business case to ensure that it still makes sense for your organization to invest in the project
 4. Formulate Your Business Analysis Plan
-	a. The business analysis plan will bring clarity to the BA process that will be used to successfully define the detailed requirements for this project.
-	b. Responsibilities
-		i. Choosing the most appropriate types of BA deliverables
-		ii. Defining the specific list of BA deliverables that will completely cover the scope of the project & identify stakeholders who will take part in creation and validation of each deliverable
-		iii. Identify timelines for completing BA deliverables
-	c. In the absence of defining a credible and realistic plan, a set of expectations may be defined for you.
+	> a. The business analysis plan will bring clarity to the BA process that will be used to successfully define the detailed requirements for this project.
+	> b. Responsibilities
+		> > i. Choosing the most appropriate types of BA deliverables
+		> > ii. Defining the specific list of BA deliverables that will completely cover the scope of the project & identify stakeholders who will take part in creation and validation of each deliverable
+		> > iii. Identify timelines for completing BA deliverables
+	> c. In the absence of defining a credible and realistic plan, a set of expectations may be defined for you.
 
 ## Research / Information Literacy
 https://sites.google.com/site/profvanselow/success/research
