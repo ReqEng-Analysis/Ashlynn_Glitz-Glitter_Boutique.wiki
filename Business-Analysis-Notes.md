@@ -22,6 +22,32 @@ Operational Concept (OpsCon): (operational focus) ConOps informs OpsCon, drafted
 ## 29148-2018 6.2 Business or Mission Analysis Process
 https://ieeexplore.ieee.org/document/8559686
 
+Purpose
+* The purpose of the Business or Mission Analysis process is to define the business or mission problem or opportunity, characterize the solution space, and determine potential solution class(es) that could address a problem or take advantage of an opportunity.
+
+Preparation
+* Review identified problems and opportunities in the organization strategy with respect to desired organization goals or objectives.
+* Define the business or mission analysis strategy
+* Identify and plan for the necessary enabling systems or services needed to support business or mission analysis
+* Obtain or acquire access to the enabling systems or services to be used
+
+Define the Problem or Opportunity Space
+* Analyze the problems and opportunities in the context of relevant trade-space factors.
+* Analyze customer complaints, problems and opportunities in the context of relevant trade-space factors.
+* Define the mission, business, or operational problem or opportunity
+
+Characterize the solutions space
+* Define preliminary operational concepts and other concepts in life cycle stages
+* Identify candidate alternative solution classes that span the potential solution space
+
+Evaluate alternative solution classes
+* Assess each alternative solution class
+* Select the preferred alternative solutions class(es).
+
+Manage the Business or Mission Analysis
+* Maintain traceability of business or mission analysis
+* Provide key [artifacts and] information items that have been selected for baselines
+
 ## 29148-2018 8.2.2 BRS example outline
 https://ieeexplore.ieee.org/document/8559686
 
@@ -30,6 +56,35 @@ https://ieeexplore.ieee.org/document/8559686
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst
 https://www.bridging-the-gap.com/business-analysis-process/
+
+1. Get Oriented
+        a. It is important to clarify the scope, requirements, and business objectives as quickly as possible
+	b. That doesn't mean get knee-deep into the detailed requirements right away
+	c. Take time to get oriented, this will ensure you are not only moving quickly but also able to be an effective and confident contributor on the project
+	d. Responsibilities
+		i. Clarify your role as a BA to ensure we are cresting deliverables that meet stakeholder needs
+		ii. Determine primary stakeholders to engage in defining the project's business objects and scope, consult early in the project
+		iii. Understand project history
+		iv. Understand existing systems and business processes
+2. Discover the Primary Business Objectives
+	a. Uncovering and getting agreement on the business needs early in a project and before scope is defined is the quickest path forward to a successful project.
+	b. Key responsibilities
+		i. Discovering the why behind the project from primary stakeholders
+		ii. Reconciling conflicting expectations so the project is done with a shared understanding of business objectives
+		iii. Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements.
+3. Define Scope
+	a. Scope makes the business needs tangible in such a way that multiple project team participants can envision their contribution to the project and the implementation
+	b. Responsibilities:
+		i. Defining a solution approach to determine the nature and extent of tech and business process changes to be made as part of implementing the solution
+		ii. Drafting a scope statement and reviewing it with business and tech stakeholders to ensure clarity
+		iii. Confirming the business case to ensure that it still makes sense for your organization to invest in the project
+4. Formulate Your Business Analysis Plan
+	a. The business analysis plan will bring clarity to the BA process that will be used to successfully define the detailed requirements for this project.
+	b. Responsibilities
+		i. Choosing the most appropriate types of BA deliverables
+		ii. Defining the specific list of BA deliverables that will completely cover the scope of the project & identify stakeholders who will take part in creation and validation of each deliverable
+		iii. Identify timelines for completing BA deliverables
+	c. In the absence of defining a credible and realistic plan, a set of expectations may be defined for you.
 
 ## Research / Information Literacy
 https://sites.google.com/site/profvanselow/success/research
