@@ -1,1 +1,3 @@
-Welcome to the Ashlynn_Glitz-Glitter_Boutique wiki!
+# Requirements and Specifications for Ashlynn Glitz & Glitter Custom Boutique
+
+This explains and plans software for Ashlynn GLitz & Glitter Custom Boutique.
