@@ -1,5 +1,5 @@
 ### Business Analysis.md 
-https://github.com/orgs/ReqEng-Analysis/projects/3?pane=issue&itemId=18600717
+https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/BusinessAnalysis.md
 
 # Business Requirement Specification (BRS)
 The Business Requirements Specification, or BRS, is a document that specifies how a proposed software or system will contribute to meeting the business objectives of a company. The specification document details topics related to the proposed software or system such as scope, functions of the product, features of the product, etc.
