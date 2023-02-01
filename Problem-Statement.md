@@ -1,3 +1,5 @@
+_Currently verifying with sponsor_
+
 # Problem Statement
 Currently, customers are finding it difficult to browse and order company products. The website is difficult to navigate and hard to order from. Previously, the business was reliant on speaking with clients by directly messaging through platforms, such as Facebook. This was deemed to be time-consuming and often difficult to track orders.
 
