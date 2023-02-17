@@ -23,22 +23,67 @@ Requirements are typically written in the forms below:
 * Make sure to use active voice when writing requirements.
 * Use the word "shall", "are", "is", "was", "will", and "should", but avoid "must" and "shall be able to".
 * Avoid negative wording of requirements.\
-A **_condition_** can be defined as "measurable" attributes that are specified for the requirement. They are analogous to an "if" in an if-then statement; where if the _condition_ occurs then the _subject_ shall perform an _action_ on an _object_ under a _constraint_.
+A **_condition_** can be defined as "measurable" attributes that are specified for the requirement. They are analogous to an "if" in an if-then statement; where if the _condition_ occurs then the _subject_ shall perform an _action_ on an _object_ under a _constraint_. \
+\
 _Cited from ISO/IEC/IEEE 29148:2018 5.2.4_
 
 ## Characteristics of Individual Requirements
-All requirements should possess the following characteristics: \
-**__**
-**__**
-
-**__**
-
+All requirements should possess the following characteristics:
+### Necessary
+The requirement should be a vital aspect of defining a "capability, characteristic, constraint and/or quality factor" of the product. Without the requirement, the end product should result in a missing attribute, or capability, that is can not be fulfilled by implementing other requirements. In other words, the requirement is unique, specific, and vital in defining an aspect of the product.
+### Appropriate
+The requirement should be specific enough to describe the "entity to which it refers", but not overly specific in adopting unnecessary constraints that will restrict the implementation of the software.
+### Unambiguous
+The requirement is simply stated and clearly specified so that it can only be perceived and understood in a specific way (the way that it was intended). In other words, the requirement is not left up to interpretation.
+### Complete
+The requirement specifies the "capability, characteristic, constraint and/or quality factor" clearly, without any missing information needed to implement one of those entities. In other words, the requirement describes all the information needed to understand the requirement.
+### Singular
+"The requirement states a single capability, characteristic, constraint or quality factor."
+### Feasible
+The requirement can be completed given the system constraints.
+### Verifiable
+The requirement can be used to check whether the software satisfies the requirement itself. In other words, the requirement should be written in a way that can verify that the requirement is achieved based on customer satisfaction and the details of the requirement. It helps when the requirement is measurable.
+### Correct
+"The requirement is an accurate representation of the entity need from which it was transformed."
+### Conforming
+All requirements follow a standard template and style. This ensures organization and aids in automation. \
+\
 _Cited from ISO/IEC/IEEE 29148:2018 5.2.5_
 
 ## Requirements language criteria
+Requirements should focus on **what** is needed to be created, not **how** the software should be created. However, as requirements develop there can be some high-level decisions regarding the design of the system. Any assumptions or definitions should be clarified and specified. \
+"Vague and general terms shall be avoided". Examples include:
+* "superlatives;
+* subjective language;
+* vague pronouns;
+* adverbs and adjectives;
+* ambiguous logical statements;
+* open-ended, non-verifiable terms;
+* comparative phrases;
+* loopholes;
+* terms that imply totality;
+* incomplete references" \
+\
 _Cited from ISO/IEC/IEEE 29148:2018 5.2.7_
 
 ## Requirements attributes
+### Examples of requirements attributes
+* Identification
+* Version Number
+* Owner
+* Stakeholder Priority
+* Risk 
+* Rationale
+* Difficulty
+Type
+### Examples of requirements type attribute
+* Functional/Performance Requirements
+* Interface Requirements
+* Process Requirements
+* Quality (Non-Functional) Requirements
+* Usability/Quality-in-Use Requirements
+* Human Factors Requirements \
+\
 _Cited from ISO/IEC/IEEE 29148:2018 5.2.8_
 
 
