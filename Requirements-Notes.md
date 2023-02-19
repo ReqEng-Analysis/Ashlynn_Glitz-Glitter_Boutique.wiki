@@ -89,6 +89,7 @@ _Cited from ISO/IEC/IEEE 29148:2018 5.2.8_
 
 
 # Sample Requirement Statement
+The e-commerce website shall display previously created custom designs that are filtered, showing the most recently created first.
 ## Characteristics of this individual requirement
 ## Requirements language criteria
 ## Requirements attributes
