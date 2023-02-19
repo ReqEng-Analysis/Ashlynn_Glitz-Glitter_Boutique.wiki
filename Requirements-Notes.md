@@ -34,7 +34,7 @@ The requirement should be a vital aspect of defining a "capability, characterist
 ### Appropriate
 The requirement should be specific enough to describe the "entity to which it refers", but not overly specific in adopting unnecessary constraints that will restrict the implementation of the software.
 ### Unambiguous
-The requirement is simply stated and clearly specified so that it can only be perceived and understood in a specific way (the way that it was intended). In other words, the requirement is not left up to interpretation.
+The requirement is simply stated and specified so that it can only be perceived and understood in a specific way (the way that it was intended). In other words, the requirement is not left up to interpretation.
 ### Complete
 The requirement specifies the "capability, characteristic, constraint and/or quality factor" clearly, without any missing information needed to implement one of those entities. In other words, the requirement describes all the information needed to understand the requirement.
 ### Singular
@@ -89,10 +89,19 @@ _Cited from ISO/IEC/IEEE 29148:2018 5.2.8_
 
 
 # Sample Requirement Statement
-The e-commerce website shall display previously created custom designs that are filtered, showing the most recently created first.
+The e-commerce website shall display previously created custom designs that are filtered by the date that they were created.
 ## Characteristics of this individual requirement
+* Necessary: The requirement has this characteristic because the gallery is one of the main pitfalls of the current system. The gallery is vital for displaying the work of the company.
+* Appropriate: The requirement is specific enough to pinpoint what it should do, but it is not too specific in restricting the functionality or design of the site.
+* Unambiguous: The requirement is clear and can not be misinterpreted as it does not use any ambiguous terms or descriptions.
+* Complete: The requirement includes all information needed to satisfy the requirement. 
+* Singular: The requirement is specific and does not explain more than one capability of the system. There is simply a gallery that is sorted.
+* Verifiable: After the feature is completed, the requirement can be used to check whether the requirement itself has been completed. In other words, after we create the site, we can use the site to verify that we have completed the requirement.
+* Correct: The requirement is an accurate representation of what the business needs on its site. Customers need to have a way to look at designs for inspiration and to order more products.
+* Conforming: The requirement uses the last template that was listed in section 5.2.4: Requirements Construct of the ISO/IEC/IEEE 29148:2018.
 ## Requirements language criteria
+The requirement strictly focuses on what needs to be created, the gallery, not how it should be created. The requirement also does not use any vague or general terms. Any terms that may be misinterpreted, like "filtered" are clarified in the requirement itself.
 ## Requirements attributes
-### Identification
-### Stakeholder Priority
-### Type 
+* Identification: The requirement can be named Gallery-1.
+* Stakeholder Priority: Priority: High.
+* Type: The requirement is a product requirement as it pertains to the software being created and its features. The requirement does not address how or how it should not be created. The requirement is a functional requirement as it specifies what the software should do. The requirement does not address any topics related to usability, efficiency, maintainability, etc.
