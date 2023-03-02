@@ -21,9 +21,13 @@ The Ashlynn brand also offers graphic design, marketing, and photography service
   **Custom**: A product that has been designed by the customer or business. \
   **Creation**: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. \
   **Gallery**: A collection of images that showcase the work of a specific individual, topic, or business. In this context, we are showcasing designs of products that the business has created. This serves as inspiration for customers and showcases what the business is capable of creating. \
-  **Vendors**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. 
+  **Vendors**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. \
+  **Vendor Events**: A gathering of small businesses, hosted by vendors, to allow an environment to sell the products of said small businesses.
   ## 1.5 Major stakeholders 
-  Major stakeholders include Ashley Denton, also known as Ashlynn, and customers of the business. It is worth noting that some products and supplies are sourced from various suppliers. 
+  * Product Owner: The sole product/business owner is Ashley Denton, also known as Ashylynn. There are no employees of this company as Ashley is the sole individual who manages and works for the business.
+  * Customers: This group of individuals is the people who interact with the system and order products from the company.
+  * Users: Users are defined as individuals who interact with the site but have not or do not order anything from the business.
+  * Vendors: This group of individuals is comprised of other businesses that provide the base products for some custom items. For example, tumblers are bought from a vendor before customization.
 
 <p align="center">
   <img height="250" src="https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/Images/BusinessOverviewBRS.drawio.png">
@@ -35,7 +39,7 @@ References include Ashley Denton, who is the owner of the business. This also in
 
 # 3. Business management requirements
   ## 3.1 Business environment
-  The business environment is primarily online, more specifically e-commerce. However, they often provide occasional in-person sales and participate in vendor events. Because of the specified environmental factors, there are competing businesses that offer the same services. A potential influence on the business and system is the idea that other businesses may have better services and systems that would entice customers to buy from a competitor. Another aspect of the business to consider is the overall cost of creating the products and the offered price. Since most of the company's revenue is from tumblers and their variations, we must take into consideration the cost of the product itself before being customized.
+  The business environment is primarily online, more specifically e-commerce. However, they often provide occasional in-person sales and participate in vendor events. Because of the specified environmental factors, there are competing businesses that offer the same services. A potential influence on the business and system is the idea that other businesses may have better services and systems that would entice customers to buy from a competitor. Another aspect of the business to consider is the overall cost of creating the products and the offered price. Since most of the company's revenue is from tumblers and their variations, we must consider the cost of the product before being customized.
   ## 3.2 Mission, goals, and objectives
   Amplifying life through creativity, the Ashlynn brand’s mission is to always find joy in the creative scheme of life bringing a focus on branding, photography, design, and content creation while educating the future of marketing and media to discover their passion. Objectives include helping small businesses reach their marketing goals and allowing people to show off their personalities.
   ## 3.3 Business model
