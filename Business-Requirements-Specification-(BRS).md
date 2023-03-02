@@ -6,19 +6,28 @@
 # 1. Introduction
 This document specifies the business requirements for Ashlynn Glitz and Glitter Custom Boutique.
   ## 1.1 Business purpose
-  The organization's primary purpose is to provide the opportunity for others to express their personality and style through custom products. They also aim to offer unique gifts. 
+  The organization's primary purpose is to provide the opportunity for others to express their personality and style through custom products. They also aim to offer unique gifts. This product is being created to assist in the pursuit of creating an effortless experience between the customer and the business when ordering products.
   ## 1.2 Business scope
-  Ashlynn is an overall brand that consists of activities under creation, freelance content design, marketing, and photography services. Ashlynn Glitz & Glitter Custom Boutique is a subset of this brand that offers custom products and unique gifts. This document outlines and specifically is focused on the subset of Ashlynn Glitz & Glitter Custom Boutique and their current systems.
+  Ashlynn is an overall brand that consists of activities under creation, freelance content design, marketing, and photography services. Ashlynn Glitz & Glitter Custom Boutique is a subset of this brand that offers custom products and unique gifts. This document outlines and specifically is focused on the subset Ashlynn Glitz & Glitter Custom Boutique and their current systems. The Ashlynn brand also offers graphic design, marketing, and photography services, but this is outside of the scope of the current project. The current system that we will focus on throughout the document is the website of the Ashlynn Glitz & Glitter Custom Boutique. The website focuses on ordering custom products and being able to view a product gallery of previously created products. \
+\
+The Ashlynn brand also offers graphic design, marketing, and photography services, but this is outside of the scope of the current project.
   ## 1.3 Overview
-  The major internal division that this document is concerned about is Ashlynn Glitz & Glitter Custom Boutique. The main external entity that we are concerned with is providing services and products for customers. The business is responsible for creating products that are designed by the customer. 
+  The major internal division that this document is concerned about is Ashlynn Glitz & Glitter Custom Boutique. The main external entity that we are concerned with is providing services and products for customers. Another external entity is the vendors that provide some of the products that are needed to complete the custom-ordered products. The business is responsible for creating products that are designed by the customer. 
+
   ## 1.4 Definitions 
-  Products: Currently include tumblers, pens, earrings, and seasonal items. Defines what is created by the business
-  Supplies: Anything to use to create the products.
-  Custom: A product that has been designed by the customer or business. 
-  Creation: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. 
+  **Customer**: An individual who buys and, or requests, a custom product to be made. \
+  **Products**: Currently include tumblers, pens, earrings, and seasonal items. Defines what is created by the business. \
+  **Supplies**: Anything to use to create the products. \
+  **Custom**: A product that has been designed by the customer or business. \
+  **Creation**: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. \
+  **Gallery**: A collection of images that showcase the work of a specific individual, topic, or business. In this context, we are showcasing designs of products that the business has created. This serves as inspiration for customers and showcases what the business is capable of creating. \
+  **Vendors**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. 
   ## 1.5 Major stakeholders 
   Major stakeholders include Ashley Denton, also known as Ashlynn, and customers of the business. It is worth noting that some products and supplies are sourced from various suppliers. 
 
+<p align="center">
+  <img height="250" src="https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/Images/BusinessOverviewBRS.drawio.png">
+</p>
 
 # 2. References
 References include Ashley Denton, who is the owner of the business. This also includes the [current business website](https://ashlynndesign.bigcartel.com/) and [Facebook storefront](https://www.facebook.com/ashlynnglitzandglitter). I, the developer and creator of this document, also pose as a resource as I have ordered and experienced working and ordering from the business several times. Because of this, I can provide a customer's perspective of the business and its systems.
@@ -83,7 +92,7 @@ References include Ashley Denton, who is the owner of the business. This also in
   ## 6.1 Preliminary acquisition concept
   Before developing the system, information and input should be collected from existing customers and stakeholders through elicitation to have a better idea of the specifics of how the site and its features should be implemented. After this, analysis of these results is essential in specifying detailed requirements for the site to be created in a timely and specified manner. Constant contact should be established with the major stakeholders to ensure that the product is clearly defined throughout its production. The design and usability of the system should be emphasized throughout the entire process.
   ## 6.2 Preliminary deployment concept
-  The site should be introduced into operations when it is functional enough to continue business operations. This includes ordering capabilities and admin editing the site to add and edit products. Specific features, such as communication with customers on the site, customer login, and other features should be implemented and updated in iterations after the intial release.
+  The site should be introduced into operations when it is functional enough to continue business operations. This includes ordering capabilities and admin editing the site to add and edit products. Specific features, such as communication with customers on the site, customer login, and other features should be implemented and updated in iterations after the initial release.
   ## 6.3 Preliminary support concept
   Since this is a site for a small business, there is no dire need for a structured support system. The business is responsible for checking that the system is running as defined. If any issues may arise, the developers can be outsourced to fix the issues that are present. Customer support can also be outsourced to another company if needed, but cost and need must but assessed before acquisition. 
   ## 6.4 Preliminary retirement concept
