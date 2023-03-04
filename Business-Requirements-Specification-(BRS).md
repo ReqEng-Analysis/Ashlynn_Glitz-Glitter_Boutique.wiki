@@ -4,7 +4,12 @@
 
 
 # 1. Introduction
-This document specifies the business requirements for Ashlynn Glitz and Glitter Custom Boutique.
+This document specifies the business requirements for Ashlynn Glitz and Glitter Custom Boutique. \
+### Revisions 
+> **_Version: 1_**
+> * Product Name: Ashlynn Glitz and Glitter Custom Boutique Website
+> * Date of Release: 3/4/23
+> * Desc: Completed documentation of BRS
   ## 1.1 Business purpose
   The organization's primary purpose is to provide the opportunity for others to express their personality and style through custom products. They also aim to offer unique gifts. This product is being created to assist in the pursuit of creating an effortless experience between the customer and the business when ordering products.
   ## 1.2 Business scope
@@ -15,14 +20,15 @@ The Ashlynn brand also offers graphic design, marketing, and photography service
   The major internal division that this document is concerned about is Ashlynn Glitz & Glitter Custom Boutique. The main external entity that we are concerned with is providing services and products for customers. Another external entity is the vendors that provide some of the products that are needed to complete the custom-ordered products. The business is responsible for creating products that are designed by the customer. 
 
   ## 1.4 Definitions 
-  **Customer**: An individual who buys and, or requests, a custom product to be made. \
-  **Products**: Currently include tumblers, pens, earrings, and seasonal items. Defines what is created by the business. \
-  **Supplies**: Anything to use to create the products. \
-  **Custom**: A product that has been designed by the customer or business. \
-  **Creation**: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. \
-  **Gallery**: A collection of images that showcase the work of a specific individual, topic, or business. In this context, we are showcasing designs of products that the business has created. This serves as inspiration for customers and showcases what the business is capable of creating. \
-  **Vendors**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. \
-  **Vendor Events**: A gathering of small businesses, hosted by vendors, to allow an environment to sell the products of said small businesses.
+  **_Customer_**: An individual who buys and, or requests, a custom product to be made. \
+  **_Products_**: Currently include tumblers, pens, earrings, and seasonal items. Defines what is created by the business. \
+  **_Supplies_**: Anything to use to create the products. \
+  **_Custom_**: A product that has been designed by the customer or business. \
+  **_Creation_**: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. \
+  **_Gallery_**: A collection of images that showcase the work of a specific individual, topic, or business. In this context, we are showcasing designs of products that the business has created. This serves as inspiration for customers and showcases what the business is capable of creating. \
+  **_Vendors_**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. \
+  **_Vendor Events_**: A gathering of small businesses, hosted by vendors, to allow an environment to sell the products of said small businesses. \
+  **_Medium Fidelity Wireframes_**: Medium Fidelity Wireframes are more detailed than low-fidelity wireframes. They tend to include more of the final design as they are typically created in a stage of the process where requirements and details are beginning to get more specific. They tend to have more color and or detail. They allow the client to see the progress in their design and visualize the direction that the product is going in. Medium Fidelity Wireframes are typically recreated throughout the design process as the client is giving feedback, ensuring the design is what they want.
   ## 1.5 Major stakeholders 
   * Product Owner: The sole product/business owner is Ashley Denton, also known as Ashylynn. There are no employees of this company as Ashley is the sole individual who manages and works for the business.
   * Customers: This group of individuals is the people who interact with the system and order products from the company.
@@ -30,12 +36,14 @@ The Ashlynn brand also offers graphic design, marketing, and photography service
   * Vendors: This group of individuals is comprised of other businesses that provide the base products for some custom items. For example, tumblers are bought from a vendor before customization.
 
 <p align="center">
-  <img height="250" src="https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/Images/BusinessOverviewBRS.drawio.png">
+  <img height="350" src="https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/Images/BusinessOverviewBRS.drawio.png">
 </p>
 
 # 2. References
-References include Ashley Denton, who is the owner of the business. This also includes the [current business website](https://ashlynndesign.bigcartel.com/) and [Facebook storefront](https://www.facebook.com/ashlynnglitzandglitter). I, the developer and creator of this document, also pose as a resource as I have ordered and experienced working and ordering from the business several times. Because of this, I can provide a customer's perspective of the business and its systems.
-
+References include Ashley Denton, who is the owner of the business. This also includes the [current business website](https://ashlynndesign.bigcartel.com/) and [Facebook storefront](https://www.facebook.com/ashlynnglitzandglitter). I, the developer and creator of this document, also pose as a resource as I have ordered and experienced working and ordering from the business several times. Because of this, I can provide a customer's perspective of the business and its systems. Other resources used for this document are listed below.
+* "ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering," in ISO/IEC/IEEE 29148:2018(E) , vol., no., pp.1-104, 30 Nov. 2018, doi: 10.1109/IEEESTD.2018.8559686.
+* Weigers, K. and Beatty, J. (2013) Software Requirements. 3rd ed. Redmond, WA: Microsoft Press, U.S.
+* Bourque, P. and Fairley, R.E. (2014) Guide to the Software Engineering Body of Knowledge: SWEBOK. Los Alamitos, CA: IEEE Computer Society.  
 
 # 3. Business management requirements
   ## 3.1 Business environment
@@ -81,7 +89,18 @@ References include Ashley Denton, who is the owner of the business. This also in
   * Due to the customized nature of the products, all sales are final, meaning no returns or exchanges.
   * There are no defined time constraints since the business consistently works at varying times.
   ### b) description of the proposed system;
-  The system to be created is an e-commerce website that would aid in the automation of ordering and displaying the products of the business in an organized manner. A sufficient system would allow for better marketing and smoother business operations.
+  Currently, customers are finding it difficult to browse and order company products. The website is difficult to navigate and hard to order from. Previously, the business was reliant on speaking with clients by directly messaging through platforms, such as Facebook. This was deemed to be time-consuming and often difficult to track orders.\
+\
+To browse through products, customers are expected to scroll through hundreds of photos of past designs making it an erroneous task to find or create a design for their custom product. It is also difficult to know what products are available. As this is a small business, there are often new products that may come and go. The website is not continuously maintained to know all the products that may be available at the time of browsing or purchasing. The current website is not as e-commerce friendly as it should be which results in a potential loss of revenue and company outreach.\
+\
+The system to be created is an e-commerce website that would aid in the automation of ordering and displaying the products of the business in an organized manner. A sufficient system would allow for better marketing and smoother business operations.
+
+Our current assumptions include but are not limited to:
+> * Customers are finding it difficult to order and browse through the company's products
+> * A well-executed solution to the above problem statement will result in better marketing for the business.
+> * A well-executed solution to the above problem statement could result in greater revenue for the business.
+> * The business offers a good range of products but it has not been organized in a fashion to be easily presented to a customer.
+
   ### c) modes of system operation;
   The system should allow for the ordering and browsing of products. The site should also allow for the business to easily update the products, prices, and other information that is displayed on the site. The customer should also be able to view past orders. The functionality for communicating with the customer should also be assessed and implemented within the system.
   ### d) user classes and other involved personnel; and
@@ -94,9 +113,18 @@ References include Ashley Denton, who is the owner of the business. This also in
 
 # 6. Other preliminary life-cycle concepts
   ## 6.1 Preliminary acquisition concept
-  Before developing the system, information and input should be collected from existing customers and stakeholders through elicitation to have a better idea of the specifics of how the site and its features should be implemented. After this, analysis of these results is essential in specifying detailed requirements for the site to be created in a timely and specified manner. Constant contact should be established with the major stakeholders to ensure that the product is clearly defined throughout its production. The design and usability of the system should be emphasized throughout the entire process.
+  Before developing the system, information and input should be collected from existing customers and stakeholders through elicitation to have a better idea of the specifics of how the site and its features should be implemented. After this, analysis of these results is essential in specifying detailed requirements for the site to be created in a timely and specified manner. Constant contact should be established with the major stakeholders to ensure that the product is clearly defined throughout its production. The design and usability of the system should be emphasized throughout the entire process. \
+\
+Given these criteria, below we have illustrated medium fidelity wireframes to visualize the proposed website.
+
+<p align="center">
+  <img width="1000" src="https://github.com/ReqEng-Analysis/Ashlynn_Glitz-Glitter_Boutique/blob/main/Images/Wireframe%20demo-Page-5.jpg">
+</p>
+
+To create the design of the Ashlynn Glitz & Glitter Custom Boutique e-commerce site, we started by thinking of the main functions of an e-commerce site. We also reviewed the problem statement and the business statement to solidify my understanding of some of the requirements of the system. One of the biggest features was ensuring that the ordering of custom products is clear for both the user and easy to read for the business. We made sure to focus our attention on this page of the system. The page outlines many clear areas for data entry when ordering a custom product. Another important aspect of the website was allowing the customers to easily browse products that have been created. Because of this, we felt it was important to include a gallery where customers can order a custom product by clicking on the photo of the product. They could also easily browse through the gallery like a design catalog. First, we did a rough sketch of the system, then translated them to medium-fidelity wireframes that have more images, colors, and details of some of the functionalities of the system. While translating the sketch to a medium fidelity wireframe we found ourselves thinking about more of the requirements of the system. This allowed us to be more specific with the features that we add to ensure that they are sufficient for the site and the business.
+
   ## 6.2 Preliminary deployment concept
-  The site should be introduced into operations when it is functional enough to continue business operations. This includes ordering capabilities and admin editing the site to add and edit products. Specific features, such as communication with customers on the site, customer login, and other features should be implemented and updated in iterations after the initial release.
+  The site should be introduced into operations when it is functional enough to continue business operations. This includes ordering capabilities and admin editing the site to add and edit products. Specific features, such as communication with customers on the site, customer login, and other features should be implemented and updated in iterations after the initial release. Before deployment, we must ensure that all high-priority requirements are fulfilled.
   ## 6.3 Preliminary support concept
   Since this is a site for a small business, there is no dire need for a structured support system. The business is responsible for checking that the system is running as defined. If any issues may arise, the developers can be outsourced to fix the issues that are present. Customer support can also be outsourced to another company if needed, but cost and need must but assessed before acquisition. 
   ## 6.4 Preliminary retirement concept
