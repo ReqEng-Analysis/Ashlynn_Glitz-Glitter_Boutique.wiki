@@ -89,7 +89,7 @@ _Cited from ISO/IEC/IEEE 29148:2018 5.2.8_
 
 
 # Sample Requirement Statement
-The e-commerce website shall display previously created custom designs that are filtered by the date that they were created.
+The e-commerce website shall display previously created custom designs that are filtered by the date that they were created within a minute.
 ## Characteristics of this individual requirement
 * Necessary: The requirement has this characteristic because the gallery is one of the main pitfalls of the current system. The gallery is vital for displaying the work of the company.
 * Appropriate: The requirement is specific enough to pinpoint what it should do, but it is not too specific in restricting the functionality or design of the site.
