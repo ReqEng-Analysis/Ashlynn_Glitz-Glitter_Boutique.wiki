@@ -26,7 +26,7 @@ The Ashlynn brand also offers graphic design, marketing, and photography service
   **_Custom_**: A product that has been designed by the customer or business. \
   **_Creation_**: Products are handmade by the business by a custom design using supplies, including but not limited to, glitter, alcohol ink, vinyl, epoxy resin, and rhinestones. \
   **_Gallery_**: A collection of images that showcase the work of a specific individual, topic, or business. In this context, we are showcasing designs of products that the business has created. This serves as inspiration for customers and showcases what the business is capable of creating. \
-  **_Vendors_**: External businesses that provide the base product to Ashlynn Glits & Glitter Custom Boutique to complete the design and order. \
+  **_Vendors_**: External businesses that provide the base product to Ashlynn Glitz & Glitter Custom Boutique to complete the design and order. \
   **_Vendor Events_**: A gathering of small businesses, hosted by vendors, to allow an environment to sell the products of said small businesses. \
   **_Medium Fidelity Wireframes_**: Medium Fidelity Wireframes are more detailed than low-fidelity wireframes. They tend to include more of the final design as they are typically created in a stage of the process where requirements and details are beginning to get more specific. They tend to have more color and or detail. They allow the client to see the progress in their design and visualize the direction that the product is going in. Medium Fidelity Wireframes are typically recreated throughout the design process as the client is giving feedback, ensuring the design is what they want.
   ## 1.5 Major stakeholders 
